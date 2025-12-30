@@ -1,4 +1,4 @@
-# Coding Agent
+# CodeMedic
 
 A lightweight agentic coding assistant powered by Google's Gemini API. This project is a toy implementation of tools like Cursor/Zed's Agentic Mode or Claude Code, demonstrating how AI agents can autonomously debug and fix code through function calling.
 
